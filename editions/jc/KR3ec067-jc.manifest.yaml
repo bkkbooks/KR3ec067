@@ -1,0 +1,254 @@
+canonical_identifier: bkk:krp/KR3ec067/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ec067/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 食鑑本草
+  identifiers:
+    krp: KR3ec067
+  tags:
+    kr-categories: KR3ec
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ec067.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3ec067_000-jc.yaml, hash: 'sha256:ec1ce7e627ea4fc5e64fb73763cdba996af63f67c0f29ca52043dbc6e3a3ff73'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ec067_000-jc.markers.yaml, hash: 'sha256:0dc329d3c1fe8285dff6a73c68a222cb23ed84b4774a6d0bfdb40cca2d058cf7'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 163
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d3.h1s1
+    span:
+    - body
+    - 0
+    - 407
+  label: 谷
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d4.h1s1
+    span:
+    - body
+    - 407
+    - 1100
+  label: 菜
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d5.h1s1
+    span:
+    - body
+    - 1100
+    - 1299
+  label: 瓜
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d6.h1s1
+    span:
+    - body
+    - 1299
+    - 2006
+  label: 果
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d7.h1s1
+    span:
+    - body
+    - 2006
+    - 2392
+  label: 味
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d8.h1s1
+    span:
+    - body
+    - 2392
+    - 2544
+  label: 鳥
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d9.h1s1
+    span:
+    - body
+    - 2544
+    - 2720
+  label: 獸
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d10.h1s1
+    span:
+    - body
+    - 2720
+    - 2986
+  label: 鱗
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d11.h1s1
+    span:
+    - body
+    - 2986
+    - 3111
+  label: 甲
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d12.h1s1
+    span:
+    - body
+    - 3111
+    - 3163
+  label: 蟲
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d13.h1s1
+    span:
+    - body
+    - 3163
+    - 3941
+  label: 風
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d14.h1s1
+    span:
+    - body
+    - 3941
+    - 4153
+  label: 寒
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d15.h1s1
+    span:
+    - body
+    - 4153
+    - 4291
+  label: 暑
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d16.h1s1
+    span:
+    - body
+    - 4291
+    - 4485
+  label: 濕
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d17.h1s1
+    span:
+    - body
+    - 4485
+    - 4882
+  label: 燥
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d18.h1s1
+    span:
+    - body
+    - 4882
+    - 4962
+  label: 氣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d19.h1s1
+    span:
+    - body
+    - 4962
+    - 5281
+  label: 血
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d20.h1s1
+    span:
+    - body
+    - 5281
+    - 5377
+  label: 痰
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d21.h1s1
+    span:
+    - body
+    - 5377
+    - 6227
+  label: 虛
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d22.h1s1
+    span:
+    - body
+    - 6227
+    - 6293
+  label: 實
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d23.h1s1
+    span:
+    - body
+    - 6293
+    - 7059
+  label: 附錄
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ec067_jc_000-d24.h1s1
+    span:
+    - body
+    - 7059
+    - 9080
+  label: 重刻大宗伯董玄宰先生秘傳延壽丹方
+  type: section
+  level: 1
+hash: sha256:ba7dd9811499cf9a0499ef374297b33a64474c2b994eb7760d2668b102788f4b
