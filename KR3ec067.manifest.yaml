@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ec067_000.yaml, hash: 'sha256:6253a9639a9ec40da81b9547b286314dfb7fadf4c80e5758881a7724d232307a'}
+  - {seq: 0, filename: KR3ec067_000.yaml, hash: 'sha256:ec1ce7e627ea4fc5e64fb73763cdba996af63f67c0f29ca52043dbc6e3a3ff73'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ec067_000.markers.yaml, hash: 'sha256:e77f9e39e27b362a899d46beb645c88f3913ac02977969daf0f1ab4fb79a2a90'}
+  - {seq: 0, role: markers, filename: assets/KR3ec067_000.markers.yaml, hash: 'sha256:10fdc5c94eba89a982d0f7773c1dc51b79119de68ef67b2cb5c3db0b6025b5d4'}
 table_of_contents:
 - ref:
     seq: 0
@@ -251,7 +251,4 @@ table_of_contents:
   label: 重刻大宗伯董玄宰先生秘傳延壽丹方
   type: section
   level: 1
-hash: sha256:e677c790b65ed179289011ea3314c215bca0b7ea74b81c9c898635849dc3177a
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:9dcf7fe73de5affb70e35de8c57cb2177448aceea803e1aa8761383e74f4a7c6
