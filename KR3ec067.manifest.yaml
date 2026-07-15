@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ec067/v1
 canonical_location: https://kanripo.org/bkk/KR3ec067/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 食鑑本草
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ec067_000.yaml, hash: 'sha256:ec1ce7e627ea4fc5e64fb73763cdba996af63f67c0f29ca52043dbc6e3a3ff73'}
+  - {seq: 0, filename: KR3ec067_000.yaml, hash: 'sha256:fa6ce22d859d89f69ee20bc66a808cc0167c139c20581d3892b5a1981202201a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ec067_000.markers.yaml, hash: 'sha256:10fdc5c94eba89a982d0f7773c1dc51b79119de68ef67b2cb5c3db0b6025b5d4'}
+  - {seq: 0, role: markers, filename: assets/KR3ec067_000.markers.yaml, hash: 'sha256:a5dee1d9c0deeebe36497db75373529fee5faa40428e4c266448bc6e5ba26355'}
 table_of_contents:
 - ref:
     seq: 0
@@ -251,4 +251,7 @@ table_of_contents:
   label: 重刻大宗伯董玄宰先生秘傳延壽丹方
   type: section
   level: 1
-hash: sha256:9dcf7fe73de5affb70e35de8c57cb2177448aceea803e1aa8761383e74f4a7c6
+hash: sha256:de93659ba6cdc8144f3a0fae8fe79588c0151f6baefa4f1cd269790f16485a15
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
