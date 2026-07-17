@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3ec067_000.yaml, hash: 'sha256:fa6ce22d859d89f69ee20bc66a808cc0167c139c20581d3892b5a1981202201a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ec067_000.markers.yaml, hash: 'sha256:a5dee1d9c0deeebe36497db75373529fee5faa40428e4c266448bc6e5ba26355'}
+  - {seq: 0, role: markers, filename: assets/KR3ec067_000.markers.yaml, hash: 'sha256:614d75d1bb1287edfd5d9e934585b8c5bc2df7a76a657b896167011dac6f0193'}
 table_of_contents:
 - ref:
     seq: 0
@@ -251,7 +251,7 @@ table_of_contents:
   label: 重刻大宗伯董玄宰先生秘傳延壽丹方
   type: section
   level: 1
-hash: sha256:de93659ba6cdc8144f3a0fae8fe79588c0151f6baefa4f1cd269790f16485a15
+hash: sha256:d77f67615454d86e6ec2f9e688867e4a9c65038e895c19acbbb69ebe67cdadd7
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
